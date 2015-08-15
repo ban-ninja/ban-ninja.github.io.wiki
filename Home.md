@@ -1,4 +1,4 @@
 Ban Ninja 致力于提供各种实用镜像源
 
-* [Essential 常用软件包](../Essential)
-* [Homebrew 镜像源](../Homebrew)
+* [Essential 常用软件包](Essential)
+* [Homebrew 镜像源](Homebrew)
