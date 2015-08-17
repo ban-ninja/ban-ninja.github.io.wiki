@@ -12,8 +12,6 @@
 
 1. 假如之前没使用过 qbrew，则不需要迁移，则仅设置环境变量 `HOMEBREW_BOTTLE_DOMAIN` 就足够了
 1. 直接使用 `brew update` 会失败，所以必须直接使用 git 进行操作
-1.
-
   ```sh
 # Homebrew 的元数据就是存储在 git 仓库当中，所以可以使用 git 命令操作
 cd /usr/local
